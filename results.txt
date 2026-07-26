@@ -1,0 +1,39 @@
+ML-IK PREDICTION
+========================================================================
+Model: Random Forest
+Target XYZ: [250.32675 152.57199 -51.84984]
+
+J1: 33.254709 deg (Revolute, +Z)
+J2: 14.749895 deg (Revolute, +Y)
+J3: 4.899892 deg (Revolute, -Z)
+
+Predicted XYZ: [249.74919641 153.55793441 -50.82698956]
+Cartesian error: 1.533583 mm
+Orientation error: 2.709920 deg
+
+
+ML-IK PREDICTION
+========================================================================
+Model: KNN
+Target XYZ: [250.32675 152.57199 -51.84984]
+
+J1: 30.674986 deg (Revolute, +Z)
+J2: 15.376871 deg (Revolute, +Y)
+J3: -0.428661 deg (Revolute, -Z)
+
+Predicted XYZ: [251.48081964 150.03978866 -53.03263905]
+Cartesian error: 3.023728 mm
+Orientation error: 0.457356 deg
+
+ML-IK PREDICTION
+========================================================================
+Model: Neural Network
+Target XYZ: [250.32675 152.57199 -51.84984]
+
+J1: 31.505840 deg (Revolute, +Z)
+J2: 14.664682 deg (Revolute, +Y)
+J3: 1.323437 deg (Revolute, -Z)
+
+Predicted XYZ: [251.40627162 151.388244   -50.62557942]
+Cartesian error: 2.016293 mm
+Orientation error: 0.854875 deg
